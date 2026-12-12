@@ -74,5 +74,5 @@ The commands read the example CSV and SIMG graphs and write predictions to `demo
 
 ## Citation
 
-- Fang, X. et al. Geometry-enhanced molecular representation learning for property prediction. *Nature Machine Intelligence* **4**, 127-134 (2022). https://doi.org/10.1038/s42256-021-00438-4
-- Boiko, D. A. et al. Advancing molecular machine learning representations with stereoelectronics-infused molecular graphs. *Nature Machine Intelligence* **7**, 771-781 (2025). https://doi.org/10.1038/s42256-025-01031-9
+- Jing Z, et al. Balancing Long-Wavelength Emission and High Quantum Yield through Solvent-Aware Multimodal Graph Learning. *Submitted*, 2026.
+

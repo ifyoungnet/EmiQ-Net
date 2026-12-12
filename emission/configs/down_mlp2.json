@@ -1,0 +1,6 @@
+{
+    "layer_num": 2,
+    "hidden_size": 96,
+    "dropout_rate": 0.1,
+    "act": "relu"
+}

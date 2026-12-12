@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+xyzs_shards/
+xyzs.pkl
+simg.pkl
+failed_smiles.txt

@@ -1,0 +1,53 @@
+{
+  "atom_names": [
+    "atomic_num",
+    "formal_charge",
+    "degree",
+    "chiral_tag",
+    "total_numHs",
+    "is_aromatic",
+    "hybridization"
+  ],
+  "bond_names": [
+    "bond_dir",
+    "bond_type",
+    "is_in_ring"
+  ],
+  "bond_float_names": [
+    "bond_length"
+  ],
+  "bond_angle_float_names": [
+    "bond_angle"
+  ],
+  "readout": "mean",
+  "fusion_dim": 96,
+  "simg_film_scale": 0.2,
+  "solute": {
+    "embed_dim": 96,
+    "layer_num": 3,
+    "dropout_rate": 0.2
+  },
+  "solvent": {
+    "embed_dim": 96,
+    "layer_num": 2,
+    "dropout_rate": 0.2
+  },
+  "simg": {
+    "simg_node_dim": 55,
+    "simg_edge_dim": 36,
+    "simg_hidden_sizes": [
+      96
+    ],
+    "simg_gnn_output_dim": 96,
+    "simg_fcn_hidden_dim": 128,
+    "simg_embedding_dim": 96,
+    "simg_heads": 4,
+    "simg_dropout_rate": 0.1,
+    "simg_layer_num": 2
+  },
+  "fusion_weight_init": [
+    0.0,
+    0.0,
+    -0.6931471805599453
+  ]
+}

@@ -1,0 +1,12 @@
+COC(=O)CN1C(=O)c2cc3ccc(N(C)C)cc3cc2C1=O
+CCOC(=O)C1=C(C)NC2=C(C(=O)c3ccccc32)[C@@H]1c1ccc(N(C)C)cc1
+COc1ccc(/C=C2\OC(=O)c3cc(N)ccc32)cc1
+COc1ccc(C2=C3C(C)=CC(C)=[N+]3[B-](F)(F)n3c(C)cc(C)c32)c(OC)c1
+CC(C)(C)C1=C2C=CC=[N+]2[B-](F)(F)n2cccc21
+C[NH+]1C=CC(=CC=c2ccc3c(c2)C=CC(=O)C=3)C=C1
+CC1=C2C=CC(C#Cc3ccccc3)=[N+]2[B-](F)(F)n2c(C)cc(C)c21
+O=C1OC(c2ccccc2)=N/C1=C\c1ccc(N(c2ccc(/C=C3\N=C(c4ccccc4)OC3=O)cc2)c2ccc(/C=C3\N=C(c4ccccc4)OC3=O)cc2)cc1
+CC1=CC(C)=[N+]2C1=C(c1c3ccccc3c(C)c3ccccc13)c1c(C)cc(C)n1[B-]2(F)F
+CN(C)CCNc1ccc([N+](=O)[O-])cc1[N+](=O)[O-]
+CCCCC1=Cc2c3ccc4cccc5ccc(c6cc(-c7ccc(N(c8ccccc8)c8ccccc8)cc7)n(c26)P1(=O)c1ccccc1)c3c45
+CCOC(=O)/C(C#N)=C(\C=C\c1ccc(N(c2ccccc2)c2ccccc2)cc1)c1ccccc1
